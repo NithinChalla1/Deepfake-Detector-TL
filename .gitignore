@@ -3,6 +3,7 @@
 __pycache__/
 *.py[cod]
 *.pyo
+.pytest_cache/
 
 # Virtual environments
 venv/
@@ -19,9 +20,10 @@ env/
 *.pt
 *.onnx
 
-# Datasets
+# Datasets & local outputs
 data/
 dataset/
+outputs/
 *.zip
 
 # Environment variables
